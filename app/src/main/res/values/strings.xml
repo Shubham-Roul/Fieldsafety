@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Fieldsafety</string>
+    <string name="first_aid_guide">First-Aid Guide</string>
+    <string name="survival_manual">Survival Manual</string>
+    <string name="flora_fauna_identifier">Flora and Fauna Identifier</string>
+    <string name="animal_search_results_found">Found: %1$s</string>
+    <string name="animal_search_no_results">No animals found matching that description.</string>
+    <string name="animal_search_enter_description">Enter description</string>
+    <string name="database_initializing">Initializing database...</string>
+    <string name="database_ready">Database ready. Enter description.</string>
+</resources>

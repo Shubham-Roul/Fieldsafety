@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center"
+    tools:context=".SurvivalManualActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/survival_manual"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp"/>
+
+    <Button
+        android:id="@+id/identify_flora_fauna_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Identify Flora &amp; Fauna"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/how_to_guides_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="How-to Guides" />
+
+</LinearLayout>
